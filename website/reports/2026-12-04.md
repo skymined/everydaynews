@@ -40,6 +40,27 @@
 - **출처:** TechCrunch AI
 - **키워드:** `dew` · `new` · `web` · `browser`
 
+### [TechCrunch AI가 Nvidia Jensen 관련 AI 이슈를 보도했습니다](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate)
+
+- **핵심:** TechCrunch AI가 'Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **맥락:** 오늘 AI 흐름에서 제품, 연구, 커뮤니티 반응을 함께 읽을 수 있는 참고 신호입니다.
+- **출처:** TechCrunch AI
+- **키워드:** `nvidia` · `ceo` · `jensen` · `huang`
+
+### [TechCrunch AI가 Jensen Huang 관련 AI 이슈를 보도했습니다](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says)
+
+- **핵심:** TechCrunch AI가 'Jensen Huang lied to Congress and should be prosecuted, Warren says' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **맥락:** 오늘 AI 흐름에서 제품, 연구, 커뮤니티 반응을 함께 읽을 수 있는 참고 신호입니다.
+- **출처:** TechCrunch AI
+- **키워드:** `jensen` · `huang` · `lied` · `congress`
+
+### [TechCrunch AI가 Vibe 관련 AI 이슈를 보도했습니다](https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom)
+
+- **핵심:** TechCrunch AI가 'Vibe-coding startups look to advertising for growth, but spam risks loom' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **맥락:** 오늘 AI 흐름에서 제품, 연구, 커뮤니티 반응을 함께 읽을 수 있는 참고 신호입니다.
+- **출처:** TechCrunch AI
+- **키워드:** `vibe-coding` · `startups` · `look` · `advertising`
+
 ### [Hugging Face Blog가 Molmo Bringing 관련 AI 이슈를 보도했습니다](https://huggingface.co/blog/allenai/molmo3)
 
 - **핵심:** Hugging Face Blog가 'Molmo 3: Bringing 3D understanding and grounding to an open vision-language model' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
@@ -61,143 +82,122 @@
 - **출처:** NVIDIA Developer Blog
 - **키워드:** `how` · `validate` · `factory` · `software`
 
-### [TechCrunch AI가 AI 관련 이슈를 보도했습니다](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet)
-
-- **핵심:** TechCrunch AI가 'The most important indicator in AI hasn’t turned red yet' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
-- **맥락:** 오늘 AI 흐름에서 제품, 연구, 커뮤니티 반응을 함께 읽을 수 있는 참고 신호입니다.
-- **출처:** TechCrunch AI
-- **키워드:** `the` · `most` · `important` · `indicator`
-
-### [TechCrunch AI가 Nvidia Jensen 관련 AI 이슈를 보도했습니다](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling)
-
-- **핵심:** TechCrunch AI가 'Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
-- **맥락:** 오늘 AI 흐름에서 제품, 연구, 커뮤니티 반응을 함께 읽을 수 있는 참고 신호입니다.
-- **출처:** TechCrunch AI
-- **키워드:** `nvidia` · `ceo` · `jensen` · `huang`
-
-### [TechCrunch AI가 Jensen Huang 관련 AI 이슈를 보도했습니다](https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says)
-
-- **핵심:** TechCrunch AI가 '‘The board did not ask me to leave,’ Jensen Huang says' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
-- **맥락:** 오늘 AI 흐름에서 제품, 연구, 커뮤니티 반응을 함께 읽을 수 있는 참고 신호입니다.
-- **출처:** TechCrunch AI
-- **키워드:** `the` · `board` · `did` · `not`
-
 ## 커뮤니티 시그널
 
 공식 발표와 함께 사람들의 반응이나 현장성 있는 문제의식이 보인 항목만 따로 모았습니다.
 
-### [Google News AI Search가 Big Tech 관련 AI 이슈를 보도했습니다](https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5)
+### [Google News AI Search가 NPR 관련 AI 이슈를 보도했습니다](https://news.google.com/rss/articles/CBMigwFBVV95cUxOTEFrVktsT2hRa3JXUHhGajYwbWctUElTbHNjRGVUdnNmLVd2WExodTd4UUo1QzNnMGNob0xxU3V1bzNGMDFBeUtjdFpuUzA4X1NCaWg3NVZ0eldZbHFpYlhLQjRVZllzUTBsVXBaZUx3WjROVWtnd3M5ZHZnUFZCWmFWQQ?oc=5)
 
-- **핵심:** Google News AI Search가 'Big Tech sounds encryption alarm as AI fuels cryptosecurity fears - Reuters' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
-- **맥락:** 정책·안전 이슈는 배포 범위와 기업 대응 전략을 바꿀 수 있는 변수입니다.
+- **핵심:** Google News AI Search가 'AI agents can save you money — but this is what you have to give up - NPR' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
 - **출처:** Google News AI Search
-- **키워드:** `big` · `tech` · `sounds` · `encryption`
+- **키워드:** `agents` · `can` · `save` · `you`
 
-### [Google News AI Search가 Amid Nieman 관련 AI 이슈를 보도했습니다](https://news.google.com/rss/articles/CBMirwFBVV95cUxPWEQ5Q0lLS21KSmR2d3p6TzRjaG5OZmVWRVRmdEJpMHVCMi1ZZnFnd2tJZDhvQmQzRmV2Z0VqQ2FPWmwwTVhRV1JCVFNuOVN1T2RzcU9fa0ZEb1R1ZHdtMk9NYndDQUZaNU5IcVN2SkdPeVZqNmJqNHJOWm04eGxPUHpvT1ZmNmxxRFhkNDNWanFkLWxSaWhzcmh5aTZPdlhTQ2tNSk0ybmlXMWJQcDd3?oc=5)
+### [Google News AI Search가 OpenAI Revenue 관련 AI 이슈를 보도했습니다](https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5)
 
-- **핵심:** Google News AI Search가 'Amid the AI slop, newsrooms will embrace the weird and authentically local - Nieman Journalism Lab' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **핵심:** Google News AI Search가 'OpenAI Revenue Slowdown Report Fuels Global AI Selloff - Bloomberg.com' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
 - **맥락:** 오늘 AI 흐름에서 제품, 연구, 커뮤니티 반응을 함께 읽을 수 있는 참고 신호입니다.
 - **출처:** Google News AI Search
-- **키워드:** `amid` · `the` · `slop` · `newsrooms`
+- **키워드:** `openai` · `revenue` · `slowdown` · `report`
 
-### [Google News AI Search가 Society Seed 관련 AI 이슈를 보도했습니다](https://news.google.com/rss/articles/CBMingFBVV95cUxPd1hLU0ltRW1heUZJSmoxRUo3UHZQSUx0c1hIeTZlcXZ2bGFqWlh5dUVpNm9BeXcyMC00UzVhcGlsakplRkhhR2FBZGdna3U5RlltVl9nZHR4YThEbHRFRjZtckdVTm1fN0VVdTdLMmxsM29zazRPOXJqVS00TUo4V25GVGRHVjFhYVk2V3ZIUllvOHhsSFhpUWFMOElqZw?oc=5)
+### [Google News AI Search가 Fears OpenAI 관련 AI 이슈를 보도했습니다](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQWtwQnVkMDYwdFo5a3VPN3ZkR25rMUxyMTFYOUR5Vk9IMVNwaUF0RGlnWHc2MEgyc2VpVnlpUTJFaWxCeldSVFFid3pxbzZFamJ2TnIzbFBhVW8wVVNQdjN0X0FUTXNNd3FLVTFuZ1pzZUx5QVdodHlhNlRObkVPekl5MldyY2VkeTJOUzlPX0VEb2RkdHVscElrSQ?oc=5)
 
-- **핵심:** Google News AI Search가 'AI & Society Seed Grants examine pressing questions in age of AI - Cornell Chronicle' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **핵심:** Google News AI Search가 'Fears over OpenAI missing revenue targets prompt tech sell-off - The Guardian' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
 - **맥락:** 오늘 AI 흐름에서 제품, 연구, 커뮤니티 반응을 함께 읽을 수 있는 참고 신호입니다.
 - **출처:** Google News AI Search
-- **키워드:** `society` · `seed` · `grants` · `examine`
+- **키워드:** `fears` · `over` · `openai` · `missing`
 
-### [Google News AI Search가 Here Emma 관련 AI 이슈를 보도했습니다](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUW5NbTdBLTZjUlFDeG5ubDBfd1YwQW5zWHNhTXlKNVNOaHpuXzVUXzRqbEI2WUZ6aTI4NFV2Z1IteFVlUllmOE5jb2kyZTVMQnhBNDlQeXN2blhpbTJBSnU3Vkk4emJrbDg5VjJiRk83ZVVKRDd3NnNpWWdZUXljc3NwdFpiYllvVnQyNmhSUk5aRGIxdzBwazB1YkE?oc=5)
+### [Google News AI Search가 Neocloud WSJ 관련 AI 이슈를 보도했습니다](https://news.google.com/rss/articles/CBMib0FVX3lxTE1FNTl0azRJWkpTSEtaN2RBVzhDRHpmcDdoRkNBb0NKcFc2TTZBTGFIOUlDVkYxdDNSdmo1cHozVDlPU0ktLU5tc3luYklTWFNSOVZGWDdEUkU0Ty1mVnd5eVVua0dhZS0tNW9kYlUxONIBdEFVX3lxTE9aUzhwMjhEM2xnbUhpdGV1UFVzN2g4enNvSWRnVkl1bTZDTndyNGFYcW5VS01MUktJdUlIYzNhUGd6Qjk3OC1pUFlneHczQWthVXd2d1Bic1gtOVVFR1RfZEVoUnJQRjZhMXBxSDFzS1JXS3I5?oc=5)
 
-- **핵심:** Google News AI Search가 'Here’s my problem with the AI apocalypse: how can the end of the world seem so boring? | Emma Brockes - The Guardian' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **핵심:** Google News AI Search가 'Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness - CNBC' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
 - **맥락:** 오늘 AI 흐름에서 제품, 연구, 커뮤니티 반응을 함께 읽을 수 있는 참고 신호입니다.
 - **출처:** Google News AI Search
-- **키워드:** `here` · `problem` · `the` · `apocalypse`
+- **키워드:** `neocloud` · `stocks` · `plunge` · `wsj`
 
-### [Google News AI Search가 Anthropic Yahoo 관련 AI 이슈를 보도했습니다](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQmdqeFRlZ0NGZnE5ZHhUQTdpbm9xbTdMakt3SmlTdER3Z3dQeDhmREVnNF9ZazctZ3FOdjcwZURhRkZ1aGNKWG0zWFlQUnRsZU1TNzhjTEtvS2FqNHMtU0N0c0hobHRRaEZpeF81NW15UGQ4ZWRLTGJRTl9KbUFrZkM5LWMtSFFaQ3h4bm10cnBrc2VXZzBycG1FbllmMFZkd21KYy1ybkFkZ3lzcmFvcFFROVhGT1Y0M21JWXBTZ1lYTGoxWHJmN21ZQ2hhekpUSEVUekZVLWRaSEQzRkZrYVJtZjl4Zk93bE5yZHp3bXlGZw?oc=5)
+### [Google News AI Search가 Nvidia Reuters 관련 AI 이슈를 보도했습니다](https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5)
 
-- **핵심:** Google News AI Search가 'Anthropic stock surges over $500 billion to a record high, and its average investor is finally profitable - Yahoo Finance' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **핵심:** Google News AI Search가 'Nvidia CEO faces ridicule and rebuke from both parties over affair scandal - Reuters' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
 - **맥락:** 오늘 AI 흐름에서 제품, 연구, 커뮤니티 반응을 함께 읽을 수 있는 참고 신호입니다.
 - **출처:** Google News AI Search
-- **키워드:** `anthropic` · `stock` · `surges` · `over`
+- **키워드:** `nvidia` · `ceo` · `faces` · `ridicule`
 
-### [Google News AI Search가 Reinstated NVIDIA 관련 AI 이슈를 보도했습니다](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSVBLVlotOWdjcGhNN01XNEszckpNeGl6ckRxTDRvdFpfakloWDk5LTFCbTJlLXc1cW5jTWgyMU04OVd6N2hXT3VvNk1mellMZWJJTENlRU5JSDBVT25uc1Zub1ducEoycjdJWnpWX0pWTWxNaWpPMzJrTVFRUElhNmpUbFppYXhiYWtOMFFDSXByY3hvQWpGSUVXV1ZfR1dEZEFMd3BxZFN4dGxscTl0UWJET1R1TThWc0ZPZEQxTWk?oc=5)
+### [Google News AI Search가 Exclusive OpenAI 관련 AI 이슈를 보도했습니다](https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5)
 
-- **핵심:** Google News AI Search가 'Reinstated NVIDIA CEO Jensen Huang Publicly Testifies Over Spy Scandal - C-SPAN' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **핵심:** Google News AI Search가 'Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue - WSJ' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
 - **맥락:** 오늘 AI 흐름에서 제품, 연구, 커뮤니티 반응을 함께 읽을 수 있는 참고 신호입니다.
 - **출처:** Google News AI Search
-- **키워드:** `reinstated` · `nvidia` · `ceo` · `jensen`
+- **키워드:** `exclusive` · `openai` · `trails` · `internal`
 
 ## 오늘의 논문
 
 Hugging Face 인기 논문 목록을 바탕으로, 오늘 눈에 띄는 논문들을 짧게 읽을 수 있게 정리했습니다.
 
-### 1. [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://huggingface.co/papers/2612.04362)
+### 1. [Time to Ground: Can GUI Grounding Match Human Efficiency?](https://huggingface.co/papers/2611.41659)
 
-- **한 줄:** 이 논문은 로보틱스 영역에서 새 벤치마크 또는 평가 방법을 제안하거나 검증하려는 연구입니다. (영문 용어: Open-World).
-- **아이디어:** 문제의식은 로보틱스 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 벤치마크 또는 평가 방법을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
-- **출처:** Hugging Face Papers (Top today)
-- **키워드:** `embodiverse` · `benchmarking` · `general` · `physical`
-
-### 2. [Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](https://huggingface.co/papers/2612.03216)
-
-- **한 줄:** 이 논문은 생성 모델 영역에서 새 모델 또는 방법론을 제안하거나 검증하려는 연구입니다. (영문 용어: Pixel-Space, Vision-Language).
-- **아이디어:** 문제의식은 생성 모델 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 모델 또는 방법론을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
-- **출처:** Hugging Face Papers (Top today)
-- **키워드:** `beers` · `unlocking` · `pixel-space` · `generation`
-
-### 3. [DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](https://huggingface.co/papers/2612.03900)
-
-- **한 줄:** 이 논문은 생성 모델 영역에서 새 시스템 또는 프레임워크을 제안하거나 검증하려는 연구입니다. (영문 용어: Few-step).
-- **아이디어:** 문제의식은 생성 모델 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 시스템 또는 프레임워크을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
-- **출처:** Hugging Face Papers (Top today)
-- **키워드:** `diffusionpond` · `scalable` · `and` · `online`
-
-### 4. [Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding](https://huggingface.co/papers/2612.04349)
-
-- **한 줄:** 이 논문은 멀티모달 영역에서 새 시스템 또는 프레임워크을 제안하거나 검증하려는 연구입니다. (영문 용어: Question-Aligned).
-- **아이디어:** 문제의식은 멀티모달 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 시스템 또는 프레임워크을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
-- **출처:** Hugging Face Papers (Top today)
-- **키워드:** `seeing` · `motion` · `the` · `right`
-
-### 5. [3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](https://huggingface.co/papers/2612.01413)
-
-- **한 줄:** 이 논문은 멀티모달 영역에서 새 벤치마크 또는 평가 방법을 제안하거나 검증하려는 연구입니다. (영문 용어: Real-World).
-- **아이디어:** 문제의식은 멀티모달 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 벤치마크 또는 평가 방법을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
-- **출처:** Hugging Face Papers (Top today)
-- **키워드:** `3agamefactory-gamebench` · `benchmark` · `for` · `evaluating`
-
-### 6. [Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://huggingface.co/papers/2612.02557)
-
-- **한 줄:** 이 논문은 에이전트 영역에서 새 시스템 또는 프레임워크을 제안하거나 검증하려는 연구입니다. (영문 용어: Robot-Use).
-- **아이디어:** 문제의식은 에이전트 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 시스템 또는 프레임워크을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
-- **출처:** Hugging Face Papers (Top today)
-- **키워드:** `neso` · `unlocking` · `robot-use` · `capability`
-
-### 7. [WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation](https://huggingface.co/papers/2612.01618)
-
-- **한 줄:** 이 논문은 멀티모달 영역에서 새 시스템 또는 프레임워크을 제안하거나 검증하려는 연구입니다. (영문 용어: Pixel-Space).
-- **아이디어:** 문제의식은 멀티모달 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 시스템 또는 프레임워크을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
-- **출처:** Hugging Face Papers (Top today)
-- **키워드:** `wegen2` · `native` · `pixel-space` · `modeling`
-
-### 8. [WAMderer: Spatially Grounded World-Action Model for Coherent Traversals](https://huggingface.co/papers/2612.04359)
-
-- **한 줄:** 이 논문은 생성 모델 영역에서 새 데이터셋 또는 데이터 생성 방식을 제안하거나 검증하려는 연구입니다. (영문 용어: World-Action).
-- **아이디어:** 문제의식은 생성 모델 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 데이터셋 또는 데이터 생성 방식을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
-- **출처:** Hugging Face Papers (Top today)
-- **키워드:** `wamderer` · `spatially` · `grounded` · `world-action`
-
-### 9. [DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory](https://huggingface.co/papers/2612.04169)
-
-- **한 줄:** 이 논문은 생성 모델 영역에서 새 모델 또는 방법론을 제안하거나 검증하려는 연구입니다. (영문 용어: Code-Defined, Instance-Level).
-- **아이디어:** 문제의식은 생성 모델 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 모델 또는 방법론을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
-- **출처:** Hugging Face Papers (Top today)
-- **키워드:** `driveblox` · `driving` · `video` · `generation`
-
-### 10. [PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization](https://huggingface.co/papers/2612.02018)
-
-- **한 줄:** 이 논문은 에이전트 영역에서 새 벤치마크 또는 평가 방법을 제안하거나 검증하려는 연구입니다. (영문 용어: Multi-Level).
+- **한 줄:** 이 논문은 에이전트 영역에서 새 벤치마크 또는 평가 방법을 제안하거나 검증하려는 연구입니다.
 - **아이디어:** 문제의식은 에이전트 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 벤치마크 또는 평가 방법을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
 - **출처:** Hugging Face Papers (Top today)
-- **키워드:** `previsworld` · `benchmarking` · `agentic` · `video`
+- **키워드:** `time` · `ground` · `can` · `gui`
+
+### 2. [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://huggingface.co/papers/2612.05086)
+
+- **한 줄:** 이 논문은 에이전트 영역에서 새 시스템 또는 프레임워크을 제안하거나 검증하려는 연구입니다.
+- **아이디어:** 문제의식은 에이전트 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 시스템 또는 프레임워크을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
+- **출처:** Hugging Face Papers (Top today)
+- **키워드:** `seoul` · `world` · `model` · `agentic`
+
+### 3. [Recurloop Transformer: Superposition Across Depth and Tokens](https://huggingface.co/papers/2612.03907)
+
+- **한 줄:** 이 논문은 AI 연구 영역에서 새 모델 또는 방법론을 제안하거나 검증하려는 연구입니다.
+- **아이디어:** 문제의식은 AI 연구 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 모델 또는 방법론을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
+- **출처:** Hugging Face Papers (Top today)
+- **키워드:** `recurloop` · `transformer` · `superposition` · `across`
+
+### 4. [PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act](https://huggingface.co/papers/2612.00725)
+
+- **한 줄:** 이 논문은 에이전트 영역에서 새 벤치마크 또는 평가 방법을 제안하거나 검증하려는 연구입니다.
+- **아이디어:** 문제의식은 에이전트 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 벤치마크 또는 평가 방법을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
+- **출처:** Hugging Face Papers (Top today)
+- **키워드:** `puzzlemixescape` · `let` · `multimodal` · `large`
+
+### 5. [Agentic Geometric Perception](https://huggingface.co/papers/2612.06322)
+
+- **한 줄:** 이 논문은 에이전트 영역에서 새 시스템 또는 프레임워크을 제안하거나 검증하려는 연구입니다.
+- **아이디어:** 문제의식은 에이전트 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 시스템 또는 프레임워크을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
+- **출처:** Hugging Face Papers (Top today)
+- **키워드:** `agentic` · `geometric` · `perception` · `abstract`
+
+### 6. [From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://huggingface.co/papers/2612.05163)
+
+- **한 줄:** 이 논문은 에이전트 영역에서 새 시스템 또는 프레임워크을 제안하거나 검증하려는 연구입니다. (영문 용어: Evidence-Grounded, Post-Training).
+- **아이디어:** 문제의식은 에이전트 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 시스템 또는 프레임워크을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
+- **출처:** Hugging Face Papers (Top today)
+- **키워드:** `visual` · `questions` · `execution` · `learning`
+
+### 7. [USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://huggingface.co/papers/2612.03411)
+
+- **한 줄:** 이 논문은 에이전트 영역에서 새 시스템 또는 프레임워크을 제안하거나 검증하려는 연구입니다. (영문 용어: Self-Improving, Physics-Typed).
+- **아이디어:** 문제의식은 에이전트 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 시스템 또는 프레임워크을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
+- **출처:** Hugging Face Papers (Top today)
+- **키워드:** `usdcraft` · `self-improving` · `physics-typed` · `programmatic`
+
+### 8. [AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://huggingface.co/papers/2612.05524)
+
+- **한 줄:** 이 논문은 생성 모델 영역에서 새 모델 또는 방법론을 제안하거나 검증하려는 연구입니다. (영문 용어: Large-Scale).
+- **아이디어:** 문제의식은 생성 모델 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 모델 또는 방법론을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
+- **출처:** Hugging Face Papers (Top today)
+- **키워드:** `anyflow` · `2.0` · `large-scale` · `video`
+
+### 9. [Grounded Policy Learning for Computer Use Agents](https://huggingface.co/papers/2612.04357)
+
+- **한 줄:** 이 논문은 에이전트 영역에서 새 시스템 또는 프레임워크을 제안하거나 검증하려는 연구입니다.
+- **아이디어:** 문제의식은 에이전트 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 시스템 또는 프레임워크을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
+- **출처:** Hugging Face Papers (Top today)
+- **키워드:** `grounded` · `policy` · `learning` · `for`
+
+### 10. [WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://huggingface.co/papers/2612.05396)
+
+- **한 줄:** 이 논문은 검색 결합형 모델 영역에서 새 벤치마크 또는 평가 방법을 제안하거나 검증하려는 연구입니다. (영문 용어: WBench-Long).
+- **아이디어:** 문제의식은 검색 결합형 모델 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 벤치마크 또는 평가 방법을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
+- **출처:** Hugging Face Papers (Top today)
+- **키워드:** `wbench-long` · `benchmarking` · `interactive` · `world`
