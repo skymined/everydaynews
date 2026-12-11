@@ -1,203 +1,198 @@
-# IMDIGEST - 2026-12-10
+# IMDIGEST - 2026-12-11
 
-> 2026-12-10 KST 기준 수집. AI 제품, 연구, 인프라, 커뮤니티 신호를 짧게 읽히는 브리핑으로 정리했습니다.
+> 2026-12-11 KST 기준 수집. AI 제품, 연구, 인프라, 커뮤니티 신호를 짧게 읽히는 브리핑으로 정리했습니다.
 
-2026-12-10 AI 브리핑입니다. 오늘은 TechCrunch AI, TechCrunch AI, OpenAI News에서 나온 업데이트를 중심으로 흐름을 정리했습니다. 공식 발표만이 아니라 검색과 커뮤니티에서 어떤 이야기가 같이 올라오는지도 함께 묶었습니다. Hugging Face에서 집계한 최신 인기 논문 10편도 함께 덧붙였습니다.
+2026-12-11 AI 브리핑입니다. 오늘은 AWS Machine Learning Blog, TechCrunch AI, AWS Machine Learning Blog에서 나온 업데이트를 중심으로 흐름을 정리했습니다. Hugging Face에서 집계한 최신 인기 논문 10편도 함께 덧붙였습니다.
 
 ## 브리핑 노트
 
-- **핵심 흐름:** TechCrunch AI, TechCrunch AI, OpenAI News에서 확인된 제품, 연구, 인프라 변화를 먼저 배치했습니다.
-- **현장 신호:** 커뮤니티와 검색에서 함께 떠오른 항목 5개를 별도 섹션으로 묶었습니다.
+- **핵심 흐름:** AWS Machine Learning Blog, TechCrunch AI, AWS Machine Learning Blog에서 확인된 제품, 연구, 인프라 변화를 먼저 배치했습니다.
 - **논문 큐:** Hugging Face 인기 논문 10편을 방법과 의미 중심으로 압축했습니다.
 
 ## 주요 뉴스
 
-### [TechCrunch AI가 Former Foil 관련 AI 이슈를 보도했습니다](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil)
+### [AWS Machine Learning Blog가 Jamf Amazon 관련 AI 이슈를 보도했습니다](https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore)
 
-- **핵심:** TechCrunch AI가 'Former product chief at X launches trust infrastructure startup called Foil' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
-- **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
-- **출처:** TechCrunch AI
-- **키워드:** `former` · `product` · `chief` · `launches`
-
-### [TechCrunch AI가 World Mechanics 관련 AI 이슈를 보도했습니다](https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots)
-
-- **핵심:** TechCrunch AI가 'World Mechanics launches with $30 million to peer inside the AI that powers robots' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
-- **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
-- **출처:** TechCrunch AI
-- **키워드:** `world` · `mechanics` · `launches` · `million`
-
-### [OpenAI News가 OpenAI Moonshot 관련 AI 이슈를 보도했습니다](https://openai.com/index/violence-interventions-in-chatgpt)
-
-- **핵심:** OpenAI News가 'OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
-- **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
-- **출처:** OpenAI News
-- **키워드:** `openai` · `and` · `moonshot` · `partner`
-
-### [OpenAI News가 Mazda OpenAI 관련 AI 이슈를 보도했습니다](https://openai.com/index/mazda-openai-automotive-design-astra)
-
-- **핵심:** OpenAI News가 'How Mazda and OpenAI are rethinking automotive design with Astra' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
-- **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
-- **출처:** OpenAI News
-- **키워드:** `how` · `mazda` · `and` · `openai`
-
-### [TechCrunch AI가 As Google 관련 AI 이슈를 보도했습니다](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger)
-
-- **핵심:** TechCrunch AI가 'As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
-- **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
-- **출처:** TechCrunch AI
-- **키워드:** `google` · `launches` · `its` · `agent`
-
-### [Hugging Face Blog가 QVAC TranscribePsy2 관련 AI 이슈를 보도했습니다](https://huggingface.co/blog/qvac/transcribepsy2)
-
-- **핵심:** Hugging Face Blog가 'QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
-- **맥락:** 오늘 AI 흐름에서 제품, 연구, 커뮤니티 반응을 함께 읽을 수 있는 참고 신호입니다.
-- **출처:** Hugging Face Blog
-- **키워드:** `qvac` · `transcribepsy2` · `accurate` · `multilingual`
-
-### [AWS Machine Learning Blog가 AgentCore Stripe 관련 AI 이슈를 보도했습니다](https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay)
-
-- **핵심:** AWS Machine Learning Blog가 'AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **핵심:** AWS Machine Learning Blog가 'How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
 - **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
 - **출처:** AWS Machine Learning Blog
-- **키워드:** `agentcore` · `payments` · `now` · `supports`
+- **키워드:** `how` · `jamf` · `built` · `agentic`
 
-### [Hugging Face Blog가 Agents Wake 관련 AI 이슈를 보도했습니다](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up)
+### [TechCrunch AI가 Instinct WhatsApp 관련 AI 이슈를 보도했습니다](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal)
 
-- **핵심:** Hugging Face Blog가 'Agents That Wake Up: How CUGA Listens, Acts and Reports Back' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **핵심:** TechCrunch AI가 'AI agent Instinct rolls out its own app ahead of WhatsApp removal' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
 - **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
-- **출처:** Hugging Face Blog
-- **키워드:** `agents` · `wake` · `how` · `cuga`
+- **출처:** TechCrunch AI
+- **키워드:** `agent` · `instinct` · `rolls` · `out`
 
-### [AWS Machine Learning Blog가 Enable AgentCore 관련 AI 이슈를 보도했습니다](https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments)
+### [AWS Machine Learning Blog가 Databox Genie 관련 AI 이슈를 보도했습니다](https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory)
 
-- **핵심:** AWS Machine Learning Blog가 'Enable safe agentic payments through your agent with AgentCore payments' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **핵심:** AWS Machine Learning Blog가 'How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
 - **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
 - **출처:** AWS Machine Learning Blog
-- **키워드:** `enable` · `safe` · `agentic` · `payments`
+- **키워드:** `how` · `databox` · `built` · `personalization`
 
-### [TechCrunch AI가 Nothing Carl 관련 AI 이슈를 보도했습니다](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei)
+### [AWS Machine Learning Blog가 From Hyland 관련 AI 이슈를 보도했습니다](https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore)
 
-- **핵심:** TechCrunch AI가 'Nothing plans to be more than a challenger in AI wearables, says Carl Pei' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
-- **맥락:** 오늘 AI 흐름에서 제품, 연구, 커뮤니티 반응을 함께 읽을 수 있는 참고 신호입니다.
+- **핵심:** AWS Machine Learning Blog가 'From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
+- **출처:** AWS Machine Learning Blog
+- **키워드:** `approval` · `enforcement` · `how` · `hyland`
+
+### [Microsoft Research Blog가 Research Shaping 관련 AI 이슈를 보도했습니다](https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026)
+
+- **핵심:** Microsoft Research Blog가 'Research Shaping the Future of AI: Microsoft at NeurIPS 2026' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
+- **출처:** Microsoft Research Blog
+- **키워드:** `research` · `shaping` · `the` · `future`
+
+### [AWS Machine Learning Blog가 Build WebRTC 관련 AI 이슈를 보도했습니다](https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs)
+
+- **핵심:** AWS Machine Learning Blog가 'Build conversational voice agents on WebRTC with Amazon IVS' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
+- **출처:** AWS Machine Learning Blog
+- **키워드:** `build` · `conversational` · `voice` · `agents`
+
+### [NVIDIA Developer Blog가 Develop NVIDIA 관련 AI 이슈를 보도했습니다](https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix)
+
+- **핵심:** NVIDIA Developer Blog가 'Develop NVIDIA OptiX Applications Faster with MockOptix' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
+- **출처:** NVIDIA Developer Blog
+- **키워드:** `develop` · `nvidia` · `optix` · `applications`
+
+### [TechCrunch AI가 Gemini Chrome 관련 AI 이슈를 보도했습니다](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills)
+
+- **핵심:** TechCrunch AI가 'Gemini in Chrome can now automatically apply saved AI skills' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
 - **출처:** TechCrunch AI
-- **키워드:** `nothing` · `plans` · `than` · `challenger`
+- **키워드:** `gemini` · `chrome` · `can` · `now`
 
-### [Hugging Face Blog가 You Can 관련 AI 이슈를 보도했습니다](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx)
+### [AWS Machine Learning Blog가 Track Amazon 관련 AI 이슈를 보도했습니다](https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore)
 
-- **핵심:** Hugging Face Blog가 'What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **핵심:** AWS Machine Learning Blog가 'Track agent failures with continuous insights in Amazon Bedrock AgentCore' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
+- **출처:** AWS Machine Learning Blog
+- **키워드:** `track` · `agent` · `failures` · `continuous`
+
+### [OpenAI News가 Investing San 관련 AI 이슈를 보도했습니다](https://openai.com/index/investing-in-san-francisco-housing)
+
+- **핵심:** OpenAI News가 'Investing in San Francisco' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **맥락:** 오늘 AI 흐름에서 제품, 연구, 커뮤니티 반응을 함께 읽을 수 있는 참고 신호입니다.
+- **출처:** OpenAI News
+- **키워드:** `investing` · `san` · `francisco` · `openai`
+
+### [TechCrunch AI가 Instinct Google 관련 AI 이슈를 보도했습니다](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support)
+
+- **핵심:** TechCrunch AI가 'Instinct brings its AI agent to Google Messages with RCS support' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
+- **출처:** TechCrunch AI
+- **키워드:** `instinct` · `brings` · `its` · `agent`
+
+### [AWS Machine Learning Blog가 Accelerate Amazon 관련 AI 이슈를 보도했습니다](https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer)
+
+- **핵심:** AWS Machine Learning Blog가 'Accelerate data preparation with the Amazon SageMaker AI optimizer' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
+- **출처:** AWS Machine Learning Blog
+- **키워드:** `accelerate` · `data` · `preparation` · `the`
+
+### [Hugging Face Blog가 Open Data 관련 AI 이슈를 보도했습니다](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models)
+
+- **핵심:** Hugging Face Blog가 'The Open Data Behind Nemotron Models' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
 - **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
 - **출처:** Hugging Face Blog
-- **키워드:** `what` · `you` · `can` · `build`
+- **키워드:** `the` · `open` · `data` · `behind`
 
-## 커뮤니티 시그널
+### [TechCrunch AI가 Nvidia Huang 관련 AI 이슈를 보도했습니다](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely)
 
-공식 발표와 함께 사람들의 반응이나 현장성 있는 문제의식이 보인 항목만 따로 모았습니다.
-
-### [Google News AI Search가 Control EY 관련 AI 이슈를 보도했습니다](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNjNwYUVlZHA3TDMzdUE2S1p6cUowa25NRXZhbVlfYy1Kd0FxZmxrUXJpSW9tNG5SNlNQemFLTXFrWHlxUmx1dmdGZTNXemZtcWhpSTZUeFJVTE42WG1GZ0hHemY5U2JuUDlXSjEwM3g0ekJhQWQ1SzlPR3lGY0NuaDY2SzR4ZGVXOGhhcWNIMWg2OHctTERKbkwwVG9WTUky?oc=5)
-
-- **핵심:** Google News AI Search가 'The agentic AI paradox: Control isn't a brake, it's an accelerator - EY' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
-- **맥락:** 새 모델·기능·API 변화는 실제 도입 속도와 생태계 경쟁 구도에 바로 영향을 줍니다.
-- **출처:** Google News AI Search
-- **키워드:** `the` · `agentic` · `paradox` · `control`
-
-### [Google News AI Search가 Nvidia Huang 관련 AI 이슈를 보도했습니다](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5)
-
-- **핵심:** Google News AI Search가 'Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **핵심:** TechCrunch AI가 'Nvidia’s stock gives back its Huang bump entirely' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
 - **맥락:** 오늘 AI 흐름에서 제품, 연구, 커뮤니티 반응을 함께 읽을 수 있는 참고 신호입니다.
-- **출처:** Google News AI Search
-- **키워드:** `nvidia` · `slashes` · `huang` · `salary`
+- **출처:** TechCrunch AI
+- **키워드:** `nvidia` · `stock` · `gives` · `back`
 
-### [Google News AI Search가 We Will 관련 AI 이슈를 보도했습니다](https://news.google.com/rss/articles/CBMihAFBVV95cUxORGRfQWwyR2N2WTVtcU9GQndteklhQTRBbFVaMmFnZER2WE4zcndLUXRTb21iRGREN3VlUXE0bXRUWmZORS1BVlBFOURuTllIODVRZUt5TFZXU3VaSUhhbWhqN3JDUmFPWGhtOEJCWWktU1VLMVlaWVpJaWpvTnhxYmdjcHg?oc=5)
+### [TechCrunch AI가 Google 관련 AI 이슈를 보도했습니다](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development)
 
-- **핵심:** Google News AI Search가 'Why We Will Not Publish AI Writing - The New Atlantis' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **핵심:** TechCrunch AI가 'Google engineer resigns over ‘reckless pace of AI development’' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
 - **맥락:** 오늘 AI 흐름에서 제품, 연구, 커뮤니티 반응을 함께 읽을 수 있는 참고 신호입니다.
-- **출처:** Google News AI Search
-- **키워드:** `why` · `not` · `publish` · `writing`
+- **출처:** TechCrunch AI
+- **키워드:** `google` · `engineer` · `resigns` · `over`
 
-### [Google News AI Search가 Nvidia Taiwan 관련 AI 이슈를 보도했습니다](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNlVoNy1hbVdZU2NELTRhTG4zeGFVSGdWeUdhWEtOVi1OdHRtZXlfSWV0S3VKN3puSVJjQ293MVBjRldoYzYwQVZVRkNzcUNlazkxdnh6RWtwcy1yQmJRbkcxTG56TV9LbEdwX3Z6OHEzZXVfREhnRTc5U0dST0h1b3hiX1JJX2NnV2NQMl9RZmZTN0NNb1BBblJRdWlabGhRdHhELTh3b0MyOVY1Y2VjVmxIZk84b2lNSXZzX3l3?oc=5)
+### [Hugging Face Blog가 Training Olmo 관련 AI 이슈를 보도했습니다](https://huggingface.co/blog/allenai/google-cloud-neurips)
 
-- **핵심:** Google News AI Search가 'Nvidia says it may owe large fines as it reviews chip shipments in Taiwan - The Washington Post' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
+- **핵심:** Hugging Face Blog가 'Training the next Olmo with Google Cloud TPUs' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
 - **맥락:** 오늘 AI 흐름에서 제품, 연구, 커뮤니티 반응을 함께 읽을 수 있는 참고 신호입니다.
-- **출처:** Google News AI Search
-- **키워드:** `nvidia` · `says` · `may` · `owe`
-
-### [Google News AI Search가 US Guardian 관련 AI 이슈를 보도했습니다](https://news.google.com/rss/articles/CBMihgFBVV95cUxQcWJSbzFlc1JZRm9Fb1pVYXJtRkxKbndGc2Jqb1h6Mjh1M2lPUi1LLXhfWWE0RUl4TmhUQTlZTzI3WncyRUd2eDBhdUpLRjlXREY1ZmhGMkNad0ZjUFYzRDB2dTBIMUJFV3E2VVJOZmtlNFJ5V2NzQnFRUlpFbXRGa0lLNU90QQ?oc=5)
-
-- **핵심:** Google News AI Search가 'AI attacks targeted at least 17 US states’ unemployment systems - The Guardian' 이슈를 보도했습니다. 세부 내용은 원문 확인이 필요합니다.
-- **맥락:** 오늘 AI 흐름에서 제품, 연구, 커뮤니티 반응을 함께 읽을 수 있는 참고 신호입니다.
-- **출처:** Google News AI Search
-- **키워드:** `attacks` · `targeted` · `least` · `states`
+- **출처:** Hugging Face Blog
+- **키워드:** `training` · `the` · `next` · `olmo`
 
 ## 오늘의 논문
 
 Hugging Face 인기 논문 목록을 바탕으로, 오늘 눈에 띄는 논문들을 짧게 읽을 수 있게 정리했습니다.
 
-### 1. [PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?](https://huggingface.co/papers/2612.13820)
+### 1. [Understanding and Harnessing Latent Knowledge in Large Foundation Models](https://huggingface.co/papers/2612.17246)
 
-- **한 줄:** 이 논문은 생성 모델 영역에서 새 벤치마크 또는 평가 방법을 제안하거나 검증하려는 연구입니다. (영문 용어: PsyPhys-Bench, Vision-Language).
-- **아이디어:** 문제의식은 생성 모델 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 벤치마크 또는 평가 방법을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
+- **한 줄:** 이 논문은 안전성과 신뢰성 영역에서 새 모델 또는 방법론을 제안하거나 검증하려는 연구입니다.
+- **아이디어:** 문제의식은 안전성과 신뢰성 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 모델 또는 방법론을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
 - **출처:** Hugging Face Papers (Top today)
-- **키워드:** `psyphys-bench` · `can` · `vision-language` · `models`
+- **키워드:** `understanding` · `and` · `harnessing` · `latent`
 
-### 2. [Coding2Anything](https://huggingface.co/papers/2612.11844)
+### 2. [Object Anchor:Scaling Instance-Centric Generative Video Rendering](https://huggingface.co/papers/2612.14777)
 
-- **한 줄:** 이 논문은 에이전트 영역에서 새 벤치마크 또는 평가 방법을 제안하거나 검증하려는 연구입니다.
-- **아이디어:** 문제의식은 에이전트 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 벤치마크 또는 평가 방법을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
+- **한 줄:** 이 논문은 생성 모델 영역에서 새 시스템 또는 프레임워크을 제안하거나 검증하려는 연구입니다. (영문 용어: Instance-Centric).
+- **아이디어:** 문제의식은 생성 모델 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 시스템 또는 프레임워크을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
 - **출처:** Hugging Face Papers (Top today)
-- **키워드:** `coding2anything` · `abstract` · `coding` · `agents`
+- **키워드:** `object` · `anchor` · `scaling` · `instance-centric`
 
-### 3. [CausalViT: A Native Causal Vision Encoder at Million-Token Scale](https://huggingface.co/papers/2612.11463)
+### 3. [3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](https://huggingface.co/papers/2612.17181)
 
-- **한 줄:** 이 논문은 생성 모델 영역에서 새 연구 접근을 제안하거나 검증하려는 연구입니다. (영문 용어: Million-Token).
-- **아이디어:** 문제의식은 생성 모델 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 연구 접근을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
+- **한 줄:** 이 논문은 평가 영역에서 새 벤치마크 또는 평가 방법을 제안하거나 검증하려는 연구입니다.
+- **아이디어:** 문제의식은 평가 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 벤치마크 또는 평가 방법을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
 - **출처:** Hugging Face Papers (Top today)
-- **키워드:** `causalvit` · `native` · `causal` · `vision`
+- **키워드:** `coding` · `foundations` · `representations` · `methods`
 
-### 4. [WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](https://huggingface.co/papers/2612.15097)
+### 4. [PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://huggingface.co/papers/2612.17172)
 
-- **한 줄:** 이 논문은 생성 모델 영역에서 새 벤치마크 또는 평가 방법을 제안하거나 검증하려는 연구입니다. (영문 용어: WeMM-Embedding-Omni).
-- **아이디어:** 문제의식은 생성 모델 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 벤치마크 또는 평가 방법을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
-- **출처:** Hugging Face Papers (Top today)
-- **키워드:** `wemm-embedding-omni` · `pushing` · `the` · `embedding`
-
-### 5. [OpticsLab: Can LLM Agents Run Laboratory Experiments?](https://huggingface.co/papers/2612.13082)
-
-- **한 줄:** 이 논문은 에이전트 영역에서 새 벤치마크 또는 평가 방법을 제안하거나 검증하려는 연구입니다.
-- **아이디어:** 문제의식은 에이전트 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 벤치마크 또는 평가 방법을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
-- **출처:** Hugging Face Papers (Top today)
-- **키워드:** `opticslab` · `can` · `llm` · `agents`
-
-### 6. [TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images](https://huggingface.co/papers/2612.13699)
-
-- **한 줄:** 이 논문은 에이전트 영역에서 새 벤치마크 또는 평가 방법을 제안하거나 검증하려는 연구입니다. (영문 용어: TWMI-Bench).
-- **아이디어:** 문제의식은 에이전트 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 벤치마크 또는 평가 방법을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
-- **출처:** Hugging Face Papers (Top today)
-- **키워드:** `twmi-bench` · `benchmarking` · `active` · `visual`
-
-### 7. [SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale](https://huggingface.co/papers/2612.14240)
-
-- **한 줄:** 이 논문은 멀티모달 영역에서 새 모델 또는 방법론을 제안하거나 검증하려는 연구입니다. (영문 용어: SAMTok-v2, Flexible-Prompt).
-- **아이디어:** 문제의식은 멀티모달 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 모델 또는 방법론을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
-- **출처:** Hugging Face Papers (Top today)
-- **키워드:** `samtok-v2` · `flexible-prompt` · `object` · `tokenizer`
-
-### 8. [Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](https://huggingface.co/papers/2612.00978)
-
-- **한 줄:** 이 논문은 에이전트 영역에서 새 시스템 또는 프레임워크을 제안하거나 검증하려는 연구입니다. (영문 용어: Kairos3.2, Steerability-Centric).
+- **한 줄:** 이 논문은 에이전트 영역에서 새 시스템 또는 프레임워크을 제안하거나 검증하려는 연구입니다. (영문 용어: PyRUA-Coder, Real-Time).
 - **아이디어:** 문제의식은 에이전트 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 시스템 또는 프레임워크을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
 - **출처:** Hugging Face Papers (Top today)
-- **키워드:** `kairos3.2` · `steerability-centric` · `scaling` · `world-action`
+- **키워드:** `pyrua-coder` · `1.0` · `towards` · `real-time`
 
-### 9. [Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications](https://huggingface.co/papers/2612.13254)
+### 5. [JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models](https://huggingface.co/papers/2612.16321)
+
+- **한 줄:** 이 논문은 멀티모달 영역에서 새 모델 또는 방법론을 제안하거나 검증하려는 연구입니다. (영문 용어: JoyAI-Retail-VL, E-Commerce).
+- **아이디어:** 문제의식은 멀티모달 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 모델 또는 방법론을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
+- **출처:** Hugging Face Papers (Top today)
+- **키워드:** `joyai-retail-vl` · `e-commerce` · `native` · `multimodal`
+
+### 6. [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://huggingface.co/papers/2612.15631)
+
+- **한 줄:** 이 논문은 생성 모델 영역에서 새 모델 또는 방법론을 제안하거나 검증하려는 연구입니다. (영문 용어: Qwen-SVG, Vision-Language-Audio).
+- **아이디어:** 문제의식은 생성 모델 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 모델 또는 방법론을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
+- **출처:** Hugging Face Papers (Top today)
+- **키워드:** `qwen-svg` · `unified` · `vision-language-audio` · `generation`
+
+### 7. [Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement](https://huggingface.co/papers/2612.15230)
+
+- **한 줄:** 이 논문은 에이전트 영역에서 새 벤치마크 또는 평가 방법을 제안하거나 검증하려는 연구입니다. (영문 용어: Self-Improvement).
+- **아이디어:** 문제의식은 에이전트 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 벤치마크 또는 평가 방법을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
+- **출처:** Hugging Face Papers (Top today)
+- **키워드:** `rethinking` · `search` · `agents` · `beyond`
+
+### 8. [MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos](https://huggingface.co/papers/2612.16918)
+
+- **한 줄:** 이 논문은 로보틱스 영역에서 새 시스템 또는 프레임워크을 제안하거나 검증하려는 연구입니다. (영문 용어: Vision-Language-Action, Multi-Scale).
+- **아이디어:** 문제의식은 로보틱스 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 시스템 또는 프레임워크을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
+- **출처:** Hugging Face Papers (Top today)
+- **키워드:** `midivla` · `pretraining` · `vision-language-action` · `models`
+
+### 9. [Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval](https://huggingface.co/papers/2612.17335)
+
+- **한 줄:** 이 논문은 검색 결합형 모델 영역에서 새 모델 또는 방법론을 제안하거나 검증하려는 연구입니다. (영문 용어: Feed-Forward).
+- **아이디어:** 문제의식은 검색 결합형 모델 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 모델 또는 방법론을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
+- **출처:** Hugging Face Papers (Top today)
+- **키워드:** `feed-forward` · `long` · `sequence` · `streaming`
+
+### 10. [Can Coding Agents Build Search Engines?](https://huggingface.co/papers/2612.16984)
 
 - **한 줄:** 이 논문은 에이전트 영역에서 새 벤치마크 또는 평가 방법을 제안하거나 검증하려는 연구입니다.
 - **아이디어:** 문제의식은 에이전트 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 벤치마크 또는 평가 방법을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
 - **출처:** Hugging Face Papers (Top today)
-- **키워드:** `spec2repo` · `benchmarking` · `coding` · `agents`
-
-### 10. [ClickWise: From Target Presence to Actionability in GUI Grounding](https://huggingface.co/papers/2612.11116)
-
-- **한 줄:** 이 논문은 에이전트 영역에서 새 벤치마크 또는 평가 방법을 제안하거나 검증하려는 연구입니다.
-- **아이디어:** 문제의식은 에이전트 영역의 성능, 안정성, 또는 활용성을 개선하는 데 있습니다. 핵심 접근은 새 벤치마크 또는 평가 방법을 통해 기존 한계를 줄이려는 것입니다. 세부 방법과 실험 결과는 원문 초록 확인이 필요합니다.
-- **출처:** Hugging Face Papers (Top today)
-- **키워드:** `clickwise` · `target` · `presence` · `actionability`
+- **키워드:** `can` · `coding` · `agents` · `build`
